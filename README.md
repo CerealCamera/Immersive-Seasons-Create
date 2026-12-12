@@ -3,7 +3,7 @@
 <h1>Immersive Seasons: Create Compat</h1>
 </div>
 
-Immersive Seasons: Create Compat adds [Create: Steam 'n' Rails][2] support for [Immersive Seasons][1]. It allows Immersive Seasons to encase train tracks in snow in winter and then "melt" it in warmer seasons.
+Immersive Seasons: Create Compat adds [Create: Steam 'n' Rails][2] support for [Immersive Seasons][1]. It allows Immersive Seasons to encase train tracks in snow in winter and then "melt" them in warmer seasons.
 
 Features:
 
