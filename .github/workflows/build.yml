@@ -35,7 +35,7 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-gradle4-
 
-      - name: Build Immersive Seasons Compat
+      - name: Build Immersive Seasons Create
         run: |
           ./gradlew build
 
