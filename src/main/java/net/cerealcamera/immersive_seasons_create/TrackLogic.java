@@ -1,9 +1,9 @@
 package net.cerealcamera.immersive_seasons_create;
 
 import com.railwayteam.railways.mixin_interfaces.IHasTrackCasing;
-import com.simibubi.create.AllTags;
-import com.simibubi.create.content.trains.track.BezierConnection;
-import com.simibubi.create.content.trains.track.TrackBlockEntity;
+import com.railwayteam.railways.shim.create.AllTags;
+import com.zurrtum.create.content.trains.track.BezierConnection;
+import com.zurrtum.create.content.trains.track.TrackBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.Block;
@@ -63,12 +63,12 @@ public class TrackLogic {
             BezierConnection connection = entry.getValue();
 
             if (connection instanceof IHasTrackCasing trackCasing) {
-                trackCasing.setTrackCasing(casing);
+                trackCasing.railways$setTrackCasing(casing);
                 updated = true;
 
                 if (level.isLoaded(endPos) && level.getBlockEntity(endPos) instanceof TrackBlockEntity endBE) {
                     if (endBE.getConnections().get(startPos) instanceof IHasTrackCasing secondaryTrackCasing) {
-                        secondaryTrackCasing.setTrackCasing(casing);
+                        secondaryTrackCasing.railways$setTrackCasing(casing);
                         endBE.notifyUpdate();
                     }
                 }

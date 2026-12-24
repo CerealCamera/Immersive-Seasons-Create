@@ -14,14 +14,7 @@ out/
 
 .apt_generated
 .classpath
-.eclipse/
-.factorypath
 .project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/**/bin/
 
 .vscode/
 

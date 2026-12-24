@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "${id}",
+	"version": "${version}",
+	"name": "${name}",
+	"description": "${description}",
+	"authors": [
+		"${author}"
+	],
+	"contact": {
+		"homepage": "${websiteUrl}",
+		"issues": "${issueTrackerUrl}"
+	},
+	"license": "${license}",
+	"icon": "icon.png",
+	"environment": "*",
+	"entrypoints": {},
+	"mixins": [
+		"immersive_seasons_create.mixins.json"
+	],
+	"depends": {
+		"minecraft": ">=26.1 <26.5",
+		"fabric-api": "*",
+		"immersive_seasons": ">=3.0.3",
+		"railways": "*"
+	}
+}
