@@ -14,7 +14,11 @@
 	"license": "${license}",
 	"icon": "icon.png",
 	"environment": "*",
-	"entrypoints": {},
+	"entrypoints": {
+		"main": [
+			"net.cerealcamera.immersive_seasons_create.ImmersiveSeasonsCreate"
+		]
+	},
 	"mixins": [
 		"immersive_seasons_create.mixins.json"
 	],
