@@ -36,7 +36,7 @@ public class Configuration {
             writer.append("\n");
             writer.close();
         } catch (IOException e) {
-            ImmersiveSeasonsCreateCompat.LOGGER.error("Failed writing configuration file: {}", e);
+            ImmersiveSeasonsCreate.LOGGER.error("Failed writing configuration file: {}", e);
         }
     }
 }
