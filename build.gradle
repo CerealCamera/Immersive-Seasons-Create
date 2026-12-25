@@ -25,7 +25,7 @@ repositories {
 }
 
 base {
-    archivesName = id + "neoforge"
+    archivesName = id + "-neoforge"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
