@@ -10,7 +10,7 @@ displayName = "${name}"
 authors = "${author}"
 description = '''${description}'''
 displayURL = "${websiteUrl}"
-logoFile = "icon.png"
+logoFile = "logo.png"
 itemIcon = "minecraft:snowball"
 displayTest = "IGNORE_SERVER_VERSION"
 
