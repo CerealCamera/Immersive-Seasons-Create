@@ -3,6 +3,7 @@
   "package": "net.cerealcamera.immersive_seasons_create.mixin",
   "minVersion": "0.8",
   "compatibilityLevel": "JAVA_21",
+  "priority": 1100,
   "mixins": [
     "LogicMixin"
   ],

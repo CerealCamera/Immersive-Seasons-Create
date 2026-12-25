@@ -5,6 +5,7 @@ import com.simibubi.create.AllTags;
 import com.simibubi.create.content.trains.track.BezierConnection;
 import com.simibubi.create.content.trains.track.TrackBlockEntity;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -18,9 +19,9 @@ public class TrackLogic {
     public static void process(ServerLevel level, BlockPos blockPos, BlockPos topPos, BlockState blockState, BlockState topState, boolean melt) {
         BlockPos pos;
 
-        if (blockState.is(AllTags.AllBlockTags.TRACKS.tag))
+        if (blockState.is(AllTags.AllBlockTags.TRACKS.tag) && isTrackWhitelisted(BuiltInRegistries.BLOCK.getKey(blockState.getBlock()).toString()))
             pos = blockPos;
-        else if (topState.is(AllTags.AllBlockTags.TRACKS.tag))
+        else if (topState.is(AllTags.AllBlockTags.TRACKS.tag) && isTrackWhitelisted(BuiltInRegistries.BLOCK.getKey(topState.getBlock()).toString()))
             pos = topPos;
         else
             return;
@@ -77,5 +78,20 @@ public class TrackLogic {
 
         if (updated)
             startBE.notifyUpdate();
+    }
+
+    private static boolean isTrackWhitelisted(String trackId) {
+        boolean contains = false;
+
+        for (String blacklistedTrack : Configuration.data.trackBlacklist) {
+            if (trackId.contains(blacklistedTrack)) {
+                contains = true;
+                break;
+            }
+        }
+
+        if (Configuration.data.isTrackBlacklist)
+            return !contains;
+        return contains;
     }
 }
