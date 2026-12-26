@@ -1,5 +1,7 @@
+This mod is available on [Modrinth](https://modrinth.com/project/jS6pXT5u) and [Curseforge](https://www.curseforge.com/minecraft/mc-mods/immersive-seasons-create)
+
 <div align="center">
-<img width="512" height="512" alt="Immersive Seasons: Create Compat Icon" src="src/main/resources/icon.png" />
+<img width="512" height="512" alt="Immersive Seasons: Create Compat Icon" src="icon.png" />
 <h1>Immersive Seasons: Create Compat</h1>
 </div>
 
