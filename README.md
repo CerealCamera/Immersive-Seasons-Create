@@ -18,4 +18,4 @@ The mod is an addon for [Immersive Seasons][1] adding [Create: Steam 'n' Rails][
 - [Create: Steam 'n' Rails][2] is required as vanilla Create doesn't have snowy variants for train tracks.
 
 [1]: https://github.com/CerealCamera/Immersive-Seasons
-[2]: https://github.com/Porters-of-Railways/Railway-1.21.1
+[2]: https://github.com/Layers-of-Railways/Railway
