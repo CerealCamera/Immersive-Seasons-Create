@@ -84,7 +84,7 @@ dependencies {
     implementation "maven.modrinth:serene-seasons:${project.sereneseasons_version}"
     implementation "maven.modrinth:glitchcore:${project.glitchcore_version}"
 
-    implementation "maven.modrinth:create-steam-n-rails-1.21.1:${project.railways_version}"
+    implementation "maven.modrinth:create-steam-n-rails:${project.railways_version}"
 
     implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
     implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")

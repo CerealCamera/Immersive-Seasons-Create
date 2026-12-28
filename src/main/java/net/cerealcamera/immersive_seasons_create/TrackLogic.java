@@ -64,12 +64,12 @@ public class TrackLogic {
             BezierConnection connection = entry.getValue();
 
             if (connection instanceof IHasTrackCasing trackCasing) {
-                trackCasing.setTrackCasing(casing);
+                trackCasing.railways$setTrackCasing(casing);
                 updated = true;
 
                 if (level.isLoaded(endPos) && level.getBlockEntity(endPos) instanceof TrackBlockEntity endBE) {
                     if (endBE.getConnections().get(startPos) instanceof IHasTrackCasing secondaryTrackCasing) {
-                        secondaryTrackCasing.setTrackCasing(casing);
+                        secondaryTrackCasing.railways$setTrackCasing(casing);
                         endBE.notifyUpdate();
                     }
                 }
